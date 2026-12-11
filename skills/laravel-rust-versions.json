@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "laravel_rust_version": "0.3.0",
+    "rust_framework_commit": "d1b762b2e751cedef36be5c268ab1aca95408706",
+    "rust_framework_short": "d1b762b2",
+    "rust_skeleton_commit": "9d98610f059943f741cf6205a8613a8866bd2cf7",
+    "inertia_laravel_rust_version": "0.1.2",
+    "inertia_laravel_rust_commit": "8a893eb09a88d5a01c5af44074e6bbf6aae65cae",
+    "rust_edition": "2024",
+    "msrv": "1.99",
+    "synced_at": "2026-12-11"
+  },
+  "skills": {
+    "laravel-rust-architecture-container-and-lifecycle": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "installation.md",
+        "development.md",
+        "configuration.md",
+        "structure.md",
+        "prelude.md",
+        "lifecycle.md",
+        "container.md",
+        "context.md",
+        "packages.md",
+        "time.md",
+        "strings.md",
+        "lottery.md"
+      ]
+    },
+    "laravel-rust-routing-handlers-middleware-and-errors": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "routing.md",
+        "handlers.md",
+        "middleware.md",
+        "requests.md",
+        "responses.md",
+        "urls.md",
+        "session.md",
+        "cookies.md",
+        "csrf.md",
+        "errors.md",
+        "rate-limiting.md"
+      ]
+    },
+    "laravel-rust-validation-and-input": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "validation.md"
+      ]
+    },
+    "laravel-rust-database-migrations-and-redis": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "database.md",
+        "queries.md",
+        "pagination.md",
+        "schema.md",
+        "migrations.md",
+        "seeding.md",
+        "redis.md",
+        "cache.md"
+      ]
+    },
+    "laravel-rust-models-relationships-and-search": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "models.md",
+        "model-relationships.md",
+        "factories.md",
+        "search.md"
+      ]
+    },
+    "laravel-rust-auth-authorization-and-security": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "authentication.md",
+        "authorization.md",
+        "verification.md",
+        "passwords.md",
+        "social-login.md",
+        "encryption.md",
+        "hashing.md"
+      ]
+    },
+    "laravel-rust-frontend-inertia-and-minijinja": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "inertia_version": "0.1.2",
+      "inertia_commit": "8a893eb",
+      "docs": [
+        "inertia.md",
+        "views.md",
+        "templates.md",
+        "head.md"
+      ]
+    },
+    "laravel-rust-queues-workflows-events-and-scheduling": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "queues.md",
+        "workflows.md",
+        "events.md",
+        "scheduling.md",
+        "tasks.md",
+        "processes.md"
+      ]
+    },
+    "laravel-rust-realtime-and-communications": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "broadcasting.md",
+        "websockets.md",
+        "mail.md",
+        "notifications.md",
+        "slack.md",
+        "sms.md"
+      ]
+    },
+    "laravel-rust-console-storage-http-client-and-flags": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "console.md",
+        "filesystem.md",
+        "http-client.md",
+        "feature-flags.md"
+      ]
+    },
+    "laravel-rust-testing-and-fakes": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "testing.md"
+      ]
+    },
+    "laravel-rust-observability-deployment-and-upgrades": {
+      "version": "0.3.0",
+      "commit": "d1b762b2",
+      "docs": [
+        "logging.md",
+        "tracing.md",
+        "deployment.md",
+        "upgrading.md",
+        "upgrade.md"
+      ]
+    }
+  }
+}

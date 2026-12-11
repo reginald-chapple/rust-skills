@@ -1,6 +1,6 @@
 # rust-skills
 
-A curated collection of **24 progressive-disclosure Rust Edition 2024 (`rustc 1.100.1` baseline) engineering skills** for AI coding agents, spanning modern Rust 2024 language & `1.85–1.100.1` standard-library idioms, ownership/lifetimes/`Pin` projections, algebraic data types (`!` never type) & overflow-safe conversions, traits/GATs/precise-capturing RPIT (`use<..>`), structured `core::error::Error` diagnostics & panic firewalls, zero-cost collections/iterators/UTF-8/filesystem I/O, lock-free atomics & cancel-safe `async` concurrency, hygienic macros & `const` `.rodata` LUTs, Strict-Provenance `unsafe` & `cxx` FFI, `std::alloc::Allocator` (`1.100`) arenas & safe `#[target_feature]` SIMD, Resolver-v3 Cargo workspaces & hermetic `build.rs`, `no_std` MMIO & `sat-rs` flight-software FDIR, **first-class `rustdoc` & Zero-Dread human-first code explanation**, 5-layer `Clippy`/Miri (Stacked & Tree Borrows)/Sanitizer/`loom` verification, severity-tiered PR & `unsafe`/`.await` code review, supply-chain/OWASP/`rustls` hardening, Hexagonal Domain-Driven Design & CQRS/Event Sourcing, RFC 9110 `axum 0.8` + `sqlx 0.8` services, Argon2id/Session/Passkey/OAuth 2.0 (`RFC 9700` BCP 240) authentication, `PASETO v4`/Eclipse `Biscuit`/hardened `JWT` + `Casbin` authorization, superscalar CPU numerical/scientific computing (`PyO3`/`maturin`), and neurosymbolic **Lean 4 formal verification** (`Charon + Aeneas`, `Hax`, `leanfran`, and `@[export]` `lean-sys` C FFI).
+A curated collection of **36 progressive-disclosure Rust Edition 2024 engineering skills** for AI coding agents — **24 core Rust (`rustc 1.100.1` baseline) skills** spanning modern Rust 2024 language & `1.85–1.100.1` standard-library idioms, ownership/lifetimes/`Pin` projections, algebraic data types (`!` never type) & overflow-safe conversions, traits/GATs/precise-capturing RPIT (`use<..>`), structured `core::error::Error` diagnostics & panic firewalls, zero-cost collections/iterators/UTF-8/filesystem I/O, lock-free atomics & cancel-safe `async` concurrency, hygienic macros & `const` `.rodata` LUTs, Strict-Provenance `unsafe` & `cxx` FFI, `std::alloc::Allocator` (`1.100`) arenas & safe `#[target_feature]` SIMD, Resolver-v3 Cargo workspaces & hermetic `build.rs`, `no_std` MMIO & `sat-rs` flight-software FDIR, **first-class `rustdoc` & Zero-Dread human-first code explanation**, 5-layer `Clippy`/Miri (Stacked & Tree Borrows)/Sanitizer/`loom` verification, severity-tiered PR & `unsafe`/`.await` code review, supply-chain/OWASP/`rustls` hardening, Hexagonal Domain-Driven Design & CQRS/Event Sourcing, RFC 9110 `axum 0.8` + `sqlx 0.8` services, Argon2id/Session/Passkey/OAuth 2.0 (`RFC 9700` BCP 240) authentication, `PASETO v4`/Eclipse `Biscuit`/hardened `JWT` + `Casbin` authorization, superscalar CPU numerical/scientific computing (`PyO3`/`maturin`), and neurosymbolic **Lean 4 formal verification** (`Charon + Aeneas`, `Hax`, `leanfran`, and `@[export]` `lean-sys` C FFI) — plus **12 version-pinned Laravel for Rust (`laravel-rust 0.3.0` beta @ `d1b762b2`, `inertia-laravel-rust 0.1.2`) full-stack skills** covering 100% of the official 68-guide framework surface with automated doc-drift tracking.
 
 ## Architecture & Design Principles
 
@@ -21,7 +21,7 @@ skills/
 
 ---
 
-## Skill Catalog (24 Skills Across 7 Tiers)
+## Skill Catalog (36 Skills Across 8 Tiers)
 
 ### Tier 1 — Foundations: Idioms, Ownership, Types & Traits
 
@@ -82,6 +82,25 @@ skills/
 | [`rust-numerical-and-scientific-computing`](./skills/rust-numerical-and-scientific-computing/SKILL.md) | Rust's strict IEEE-754 `as-if` determinism, 4-way multi-accumulator ILP + single-rounding FMA (`mul_add`), Neumaier compensated summation, cancellation-free Laplacian stencil reformulation, UB-free branchless subnormal flushing (never touching x86 `MXCSR` `FTZ`/`DAZ`!), zero-alloc ping-pong double buffering, `nalgebra` vs. `ndarray` (`s![]`, `multi_slice_mut`, `azip!`) vs. `faer`, L1d/L2 spatial tiling, granularity-gated `rayon` (`par_chunks` + sequential cutoff), combined `atol + rtol` float checks, and FAIR scientific libraries (`pyo3` + `maturin`) | `ieee754-ilp-fma-subnormals-and-stencils.md`, `ndarray-cache-blocking-rayon-and-fair-pyo3.md` |
 | [`rust-formal-verification-with-lean4`](./skills/rust-formal-verification-with-lean4/SKILL.md) | 3-way Rust ↔ Lean 4 architecture matrix: (1) `Charon + Aeneas` (`LLBC -> Result α`) & `Hax` (`THIR -> RustM`) extracting safe monomorphic Rust crypto (`Plonky3` ↔ `ArkLib`/`CompPoly`) and `h5i`/DDD web kernels (`transition_total` & tenant non-interference); (2) `leanfran` (`Lean.IR -> .rs` zero-Lean-runtime codegen & `#[leanfran::model]` + `proptest` + `LEANFRAN_REQUIRE=proved`); (3) `@[export]` + `lean-sys` C FFI hardened against `@&` borrowed vs. owned refcount leaks and `!Send` races (`lean_mark_mt` + `lean_initialize_thread`), plus neurosymbolic AI-prover (`Aleph`, `Aristotle`) + `#print axioms` workflows | `charon-aeneas-hax-kernels-and-ai-provers.md`, `leanfran-codegen-and-lean4-c-ffi-safety.md` |
 
+### Tier 8 — Laravel for Rust (`laravel-rust 0.3.0` Beta @ `d1b762b2`, 12 Skills)
+
+> **Beta Version Pinning:** All 12 `laravel-rust-*` skills are pinned to `laravel-rust 0.3.0` (`d1b762b2`) and `inertia-laravel-rust 0.1.2` (`8a893eb`) in [`skills/laravel-rust-versions.json`](./skills/laravel-rust-versions.json) and include a runtime `cargo pkgid laravel-rust` drift guard.
+
+| Skill | Focus & Key Coverage (68/68 Official Guides) | Reference Guides & Scripts |
+| :--- | :--- | :--- |
+| [`laravel-rust-architecture-container-and-lifecycle`](./skills/laravel-rust-architecture-container-and-lifecycle/SKILL.md) | `Application::configure()`, `[lib] name = "app"`, `#[config::section]` / `Section`, lazy `#[singleton]`/`#[bind]` DI, `#[laravel::once]`, task-local `Context` + `laravel::task::spawn`, `ServiceProvider` packages, Jiff `laravel::time`, Unicode `Str`, and `Lottery` | `bootstrap-config-prelude-and-structure.md`, `lifecycle-container-context-and-packages.md`, `utilities-jiff-time-strings-and-lottery.md` |
+| [`laravel-rust-routing-handlers-middleware-and-errors`](./skills/laravel-rust-routing-handlers-middleware-and-errors/SKILL.md) | Handler-identified `route!`/`redirect!`, `resource!`, `#[middleware]` ordering, sessions, encrypted cookies, CSRF `403 TokenMismatch`, token-bucket `Throttle`, streaming (`Streamed`/`EventStream`), and `#[derive(Status)]` + `with_errors` | `routing-handlers-requests-and-urls.md`, `middleware-sessions-cookies-csrf-and-rate-limits.md`, `responses-and-error-handling.md` |
+| [`laravel-rust-validation-and-input`](./skills/laravel-rust-validation-and-input/SKILL.md) | `#[laravel::input]` + `Valid<T>`/`ValidRequest<T>` vs. lenient `#[laravel::query]`, `Sometimes<T>` / `Sometimes<Option<T>>` `PATCH` semantics, `#[transform(...)]`, `Decimal` & `Password`, `#[validate(form = "...")]` error bags, and async `ValidationRule` | `request-query-and-upload-validation.md`, `custom-rules-patch-semantics-and-error-bags.md` |
+| [`laravel-rust-database-migrations-and-redis`](./skills/laravel-rust-database-migrations-and-redis/SKILL.md) | Unified `laravel::db` (`database-postgres`/`mysql`/`sqlite`), `db::query!` bindings, ambient transactions + `after_commit`, `PreventStaleDatabaseReads`, forward-only migrations & framework `table!()` macros, `schema:dump`, `#[seeder]`, `cache::flexible`/`memo`/`lock`, and Redis `dedicated()` | `connections-query-builder-and-pagination.md`, `schema-migrations-and-seeding.md`, `cache-stores-and-redis.md` |
+| [`laravel-rust-models-relationships-and-search`](./skills/laravel-rust-models-relationships-and-search/SKILL.md) | `#[model]`, `#[laravel::input(fills = M)]`, `Enum`/`db::Json`/`db::Embed`, explicit eager loading (no lazy loading), `#[join_row]`/`Joined`, `#[morph]`/`MorphType`, `Hooks` vs. bulk writes, `#[factory(M)]`, and `#[model(searchable)]` (`database`/Meilisearch/Typesense/Turbopuffer) | `models-attributes-casts-and-factories.md`, `relationships-eager-loading-and-search.md` |
+| [`laravel-rust-auth-authorization-and-security`](./skills/laravel-rust-auth-authorization-and-security/SKILL.md) | Single session guard (`model::Users<User>`), `RequestGuard` + `Authenticate::via`, `#[laravel::auth::page]`, `Password`/`RememberToken`/`Encrypted<T>`, `MustVerifyEmail`, `Passwords<User>`, `laravel::auth::social`, compile-time `#[policy]` structs, and `APP_PREVIOUS_KEYS` rotation | `guards-login-verification-passwords-and-social.md`, `policies-gates-encryption-and-hashing.md` |
+| [`laravel-rust-frontend-inertia-and-minijinja`](./skills/laravel-rust-frontend-inertia-and-minijinja/SKILL.md) | `inertia-laravel-rust 0.1.2` + `inertia::Middleware`, `props!` (`defer`/`optional`/`merge`/`once`/`scroll`/`.live(...)`), `INERTIA_SSR=true`, MiniJinja `.html` views (`|js` vs. `|tojson`, `csp_nonce()`, `attributes(attrs).merge`), and 5-layer `laravel::head` + JSON-LD | `inertia-protocol-shared-props-forms-and-ssr.md`, `minijinja-views-templates-and-head.md` |
+| [`laravel-rust-queues-workflows-events-and-scheduling`](./skills/laravel-rust-queues-workflows-events-and-scheduling/SKILL.md) | `#[derive(Queueable)]` + `#[job(...)]`, `Attempt`, `#[laravel::queue::middleware]`, `chain`/`batch`/`#[callback]`, deterministic `#[workflow]` + `Token<T>`/`resume_url`, `#[derive(Event)]` + `#[listener]`, `#[schedule::tasks]`, `laravel::task`, and `laravel::process` | `queues-jobs-middleware-and-drivers.md`, `durable-workflows-events-and-listeners.md`, `scheduling-concurrency-tasks-and-processes.md` |
+| [`laravel-rust-realtime-and-communications`](./skills/laravel-rust-realtime-and-communications/SKILL.md) | `#[event(broadcast(...))]` + `Broadcast`, `src/routes/channels.rs` (`private`/`presence`), local `reverb` vs. managed Laravel Cloud Reverb, `#[derive(Mailable)]` (`resend`/`ses`/`failover`), `#[notification]` + custom channels, Slack `markdown!`/interactive actions, and Telnyx E.164 SMS | `broadcasting-and-reverb-websockets.md`, `mail-mailables-and-transports.md`, `notifications-slack-and-sms.md` |
+| [`laravel-rust-console-storage-http-client-and-flags`](./skills/laravel-rust-console-storage-http-client-and-flags/SKILL.md) | `#[command]` & `clap::Parser` commands + `trap_shutdown()`, `storage` 8 MiB streaming threshold & `LaravelCloudDisk`/`S3Disk`, `laravel::http::client` (`url_parameters`, `redact_url`, retries, SSE streams), and `#[flag]` + `RequireFeature`/`ShareFeatures` | `console-commands-and-feature-flags.md`, `filesystem-storage-and-http-client.md` |
+| [`laravel-rust-testing-and-fakes`](./skills/laravel-rust-testing-and-fakes/SKILL.md) | `#[laravel::test]`, `refresh_database()` isolated transactions, `assert_json_matches` & `assert_inertia().scope(...).etc()`, RAII subsystem fakes (`queue`, `workflow`, `client`, `mail`, `notification`, `event`, `broadcast`, `storage`, `process`), `app.job`/`workflow`/`swap`, and time travel | `http-feature-tests-inertia-and-db-isolation.md`, `subsystem-fakes-queues-workflows-and-http-client.md` |
+| [`laravel-rust-observability-deployment-and-upgrades`](./skills/laravel-rust-observability-deployment-and-upgrades/SKILL.md) | `LOG_*`/`RUST_LOG`, `RequestId`, `opentelemetry` OTLP + `#[tracing::instrument(skip_all)]`, Sentry layers, production server timeouts/`trust_proxies`/`/up`, beta `0.x` `cargo pkgid` + `docs/upgrade.md` migration protocol, and automated doc-drift checks | `scripts/check_laravel_drift.sh`, `logging-tracing-otel-and-deployment.md`, `beta-upgrade-and-version-drift-protocol.md` |
+
 ---
 
 ## Workflow & Vertical-Slice Skill Activation Map
@@ -94,6 +113,8 @@ skills/
 | **4. High-Performance Numerical / Scientific Library (`Rust` + `PyO3`/`Python`)** | `rust-numerical-and-scientific-computing`, `rust-performance-allocators-and-simd`, `rust-cargo-workspaces-features-and-targets`, `rust-documentation-rustdoc-and-explanation` |
 | **5. Formally Verified Cryptographic or Multi-Tenant Domain Kernel (`Lean 4`)** | `rust-formal-verification-with-lean4`, `rust-design-patterns-and-ddd-architecture`, `rust-types-patterns-and-control-flow`, `rust-verification-clippy-miri-and-sanitizers` |
 | **6. Pre-Merge Security Audit, Documentation Polish & CI Verification Gate** | `rust-code-review`, `rust-documentation-rustdoc-and-explanation`, `rust-verification-clippy-miri-and-sanitizers`, `rust-secure-coding-supply-chain-and-hardening` |
+| **7. Full-Stack Laravel for Rust App (Inertia + Models + Auth + Testing)** | `laravel-rust-architecture-container-and-lifecycle`, `laravel-rust-routing-handlers-middleware-and-errors`, `laravel-rust-validation-and-input`, `laravel-rust-models-relationships-and-search`, `laravel-rust-auth-authorization-and-security`, `laravel-rust-frontend-inertia-and-minijinja`, `laravel-rust-testing-and-fakes` |
+| **8. Laravel for Rust Background Jobs, Workflows, Realtime & Beta Upgrades** | `laravel-rust-queues-workflows-events-and-scheduling`, `laravel-rust-realtime-and-communications`, `laravel-rust-console-storage-http-client-and-flags`, `laravel-rust-observability-deployment-and-upgrades` |
 
 ---
 
@@ -104,7 +125,7 @@ Copy the desired skills (or the entire library) into your Rust workspace's `.age
 
 ```sh
 mkdir -p /path/to/your-rust-workspace/.agents/skills
-cp -R skills/rust-* /path/to/your-rust-workspace/.agents/skills/
+cp -R skills/rust-* skills/laravel-rust-* /path/to/your-rust-workspace/.agents/skills/
 ```
 
 ### Machine-Global Installation (Available Across All Workspaces)
@@ -112,7 +133,14 @@ Symlink into your global agent skills directory:
 
 ```sh
 mkdir -p ~/.gemini/config/skills
-ln -sfn "$(pwd)"/skills/rust-* ~/.gemini/config/skills/
+ln -sfn "$(pwd)"/skills/rust-* "$(pwd)"/skills/laravel-rust-* ~/.gemini/config/skills/
+```
+
+### Checking Laravel for Rust Beta Doc Drift
+After pulling updates in `refs/laravel/rust-framework`, run [`check_laravel_drift.sh`](./skills/laravel-rust-observability-deployment-and-upgrades/scripts/check_laravel_drift.sh) to see which `laravel-rust-*` skills are affected by upstream doc changes against [`skills/laravel-rust-versions.json`](./skills/laravel-rust-versions.json):
+
+```sh
+./skills/laravel-rust-observability-deployment-and-upgrades/scripts/check_laravel_drift.sh
 ```
 
 ### Running the 5-Layer Rust 2024 Verification Gate
@@ -134,6 +162,7 @@ Guidance across this collection is distilled and empirically verified against:
 - **IETF Standards Track & Best Current Practice RFCs** — **RFC 9110** (*HTTP Semantics, STD 97*), **RFC 9700** (*Best Current Practice for OAuth 2.0 Security, BCP 240, Jan 2025*), **RFC 8996** (*Deprecating TLS 1.0 and TLS 1.1, BCP 195*), **RFC 8252** (*OAuth 2.0 for Native Apps*), **RFC 7617** (*The 'Basic' HTTP Authentication Scheme*), and **RFC 6749**
 - **Security, Architecture & Web Service Engineering** — *Awesome Rust Security Guide* (`2026`), OWASP *Cheat Sheet Series*, Luca Palmieri (*Zero To Production In Rust* & *Password Auth in Rust, From Scratch*), `Rust-DDD-kickstart`, `cqrs-es` (`doc.rust-cqrs.org`), *Multi-Model Databases with Rust Ch. 26*, `axum-quickstart` (`axum 0.8`), `realworld-axum-sqlx`, `tower-sessions`, `axum-login`, `webauthn-rs`, `rusty_paseto`, `paseto-auth`, Eclipse `biscuit-rust`, and Apache `casbin-rs`
 - **Embedded, Scientific HPC & Lean 4 Formal Verification** — *Investigation of the Rust Programming Language for Flight Software* & `sat-rs`, Hadrien Grasland (*Numerical Computing with Rust on CPU*), Carl M. Kadie (*Nine Rules for Scientific Libraries in Rust*), Veytsman et al. (*Rewrite it in Rust: A Computational Physics Case Study*, `arXiv:2410.19146`), Alastair Droop (*FAIR Reproducible Research in Rust*), Klaus, Conejero & Tolmach (*A Rust-to-Lean Verification Pipeline with AI Provers*, Runtime Verification / Verified zkEVM, `arXiv:2605.30106v2`), Conao3 (*Three Ways to Combine Lean 4 and Rust* / `leanfran`), `circuit-lean-rust-ffi`, and Hideaki Takahashi (*Proving Rust Web Application Correctness with Lean 4* / `h5i-app`)
+- **Laravel for Rust (`0.3.0` Beta)** — Official `laravel/rust-framework` (`v0.3.0` @ `d1b762b2`, 68 bundled Markdown guides), `laravel/rust` application skeleton & `.agents/skills/` (`9d98610`), `inertiajs/inertia-laravel-rust` (`v0.1.2` @ `8a893eb`), and underlying `tokio` / `axum` / `tower` / `hyper` / `tracing` / `minijinja` documentation
 
 ## License
 
